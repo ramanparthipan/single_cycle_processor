@@ -1,0 +1,29 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Sun Aug 17 17:20:59 2025
+# Process ID: 2276
+# Current directory: C:/Users/raman/VivadoProjects/simple_processor
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent11164 C:\Users\raman\VivadoProjects\simple_processor\simple_processor.xpr
+# Log file: C:/Users/raman/VivadoProjects/simple_processor/vivado.log
+# Journal file: C:/Users/raman/VivadoProjects/simple_processor\vivado.jou
+# Running On        :Deimos
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26100
+# Processor Detail  :12th Gen Intel(R) Core(TM) i7-1255U
+# CPU Frequency     :2611 MHz
+# CPU Physical cores:10
+# CPU Logical cores :12
+# Host memory       :16876 MB
+# Swap memory       :5473 MB
+# Total Virtual     :22349 MB
+# Available Virtual :3691 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/raman/VivadoProjects/simple_processor/simple_processor.xpr
+update_compile_order -fileset sources_1
+launch_simulation
+source tb_processor.tcl
+close_sim

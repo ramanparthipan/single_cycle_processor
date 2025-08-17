@@ -1,0 +1,9 @@
+0.7
+2020.2
+May 22 2024
+19:03:11
+C:/Users/raman/VivadoProjects/simple_processor/simple_processor.sim/sim_1/behav/xsim/glbl.v,1708598507,verilog,,,,glbl,,,,,,,,
+C:/Users/raman/VivadoProjects/simple_processor/simple_processor.srcs/sources_1/new/alu.v,1752913947,verilog,,C:/Users/raman/VivadoProjects/simple_processor/simple_processor.srcs/sources_1/new/processor.v,,alu,,,,,,,,
+C:/Users/raman/VivadoProjects/simple_processor/simple_processor.srcs/sources_1/new/processor.v,1752949831,verilog,,C:/Users/raman/VivadoProjects/simple_processor/simple_processor.srcs/sources_1/new/reg_file.v,,control_unit;processor,,,,,,,,
+C:/Users/raman/VivadoProjects/simple_processor/simple_processor.srcs/sources_1/new/reg_file.v,1752913990,verilog,,C:/Users/raman/VivadoProjects/simple_processor/simple_processor.srcs/sources_1/new/tb_processor.v,,reg_file,,,,,,,,
+C:/Users/raman/VivadoProjects/simple_processor/simple_processor.srcs/sources_1/new/tb_processor.v,1755444016,verilog,,,,tb_processor,,,,,,,,

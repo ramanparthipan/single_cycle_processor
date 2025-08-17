@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_processor_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_processor" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="109,997 ps"></ZoomStartTime>
+      <ZoomEndTime time="110,012 ps"></ZoomEndTime>
+      <Cursor1Time time="110,000 ps"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="345"></NameColumnWidth>
+      <ValueColumnWidth column_width="464"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="10" />
+   <wvobject fp_name="/tb_processor/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_processor/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_processor/pc_out" type="array">
+      <obj_property name="ElementShortName">pc_out[7:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_out[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_processor/inst_in" type="array">
+      <obj_property name="ElementShortName">inst_in[15:0]</obj_property>
+      <obj_property name="ObjectShortName">inst_in[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_processor/dmem_addr" type="array">
+      <obj_property name="ElementShortName">dmem_addr[7:0]</obj_property>
+      <obj_property name="ObjectShortName">dmem_addr[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_processor/dmem_wr_en" type="logic">
+      <obj_property name="ElementShortName">dmem_wr_en</obj_property>
+      <obj_property name="ObjectShortName">dmem_wr_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_processor/dmem_rd_data" type="array">
+      <obj_property name="ElementShortName">dmem_rd_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">dmem_rd_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_processor/dmem_wr_data" type="array">
+      <obj_property name="ElementShortName">dmem_wr_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">dmem_wr_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_processor/inst_mem" type="array">
+      <obj_property name="ElementShortName">inst_mem[0:255][15:0]</obj_property>
+      <obj_property name="ObjectShortName">inst_mem[0:255][15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_processor/data_mem" type="array">
+      <obj_property name="ElementShortName">data_mem[0:255][7:0]</obj_property>
+      <obj_property name="ObjectShortName">data_mem[0:255][7:0]</obj_property>
+   </wvobject>
+</wave_config>
